@@ -17,14 +17,14 @@ from typing import Dict, Any, List
 def get_theme_css(is_dark_mode: bool = False) -> str:
     if is_dark_mode:
         bg_main = "#0B132B"
-        bg_card = "#1C2541"
+        bg_card = "#17203A"
         text_primary = "#F8FAFC"
         text_secondary = "#94A3B8"
         border_color = "#3A506B"
         badge_bg = "#1E293B"
     else:
         bg_main = "#F8FAFC"
-        bg_card = "#FFFFFF"
+        bg_card = "#EDECEC"
         text_primary = "#0F172A"
         text_secondary = "#475569"
         border_color = "#E2E8F0"
